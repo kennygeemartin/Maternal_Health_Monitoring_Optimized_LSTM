@@ -2,8 +2,7 @@
 
 This package reproduces the experiments reported in the manuscript
 *An optimised long short-term memory network for maternal health risk
-classification in a mobile decision-support prototype* (submitted to the
-Journal of the Nigerian Society of Physical Sciences).
+classification in a mobile decision-support prototype*.
 
 ## 1. Contents
 
